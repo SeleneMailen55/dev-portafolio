@@ -1,14 +1,14 @@
 # Dev Portfolio
 
-Personal portfolio showcasing my projects, technical background, and approach to building software.
+Portafolio personal donde muestro mis proyectos, mi formación técnica y mi forma de encarar el desarrollo de software.
 
- **Live site:** 
+**Sitio en vivo:** 
 
-## About
+## Sobre este proyecto
 
-This is my personal portfolio, built to give recruiters and collaborators a clear overview of the projects I've worked on, the technologies I use, and how I approach problem-solving as a developer.
+Este espacio reúne los proyectos que fui construyendo, y busca reflejar cómo pienso y trabajo a la hora de desarrollar software.
 
-## Tech Stack
+## Tecnologías utilizadas
 
 - React
 - TypeScript
@@ -16,43 +16,43 @@ This is my personal portfolio, built to give recruiters and collaborators a clea
 - Tailwind CSS
 - shadcn/ui
 
-## Features
+## Funcionalidades
 
-- Overview of featured projects with descriptions and live links
-- Skills and technology summary
-- Contact section
+- Presentación de proyectos destacados con descripción y enlaces en vivo
+- Resumen de habilidades y tecnologías
+- Sección de contacto
 
-## Getting Started
+## Cómo ejecutarlo localmente
 
-### Prerequisites
+### Requisitos previos
 
-- Node.js and npm installed
+- Tener Node.js y npm instalados
 
-### Installation
+### Instalación
 
 ```bash
-# Clone the repository
+# Cloná el repositorio
 git clone https://github.com/SeleneMailen55/dev-portafolio.git
 
-# Navigate into the project
+# Entrá a la carpeta del proyecto
 cd dev-portafolio
 
-# Install dependencies
+# Instalá las dependencias
 npm install
 
-# Run the development server
+# Corré el servidor de desarrollo
 npm run dev
 ```
 
-The app will be available at `http://localhost:5173` (or the port shown in your terminal).
+La aplicación va a estar disponible en `http://localhost:5173` (o el puerto que indique la terminal).
 
-### Build for production
+### Compilar para producción
 
 ```bash
 npm run build
 ```
 
-## Contact
+## Contacto
 
 - Portfolio: 
 - LinkedIn: linkedin.com/in/selene-bustamante
@@ -60,6 +60,6 @@ npm run build
 
 ---
 
-## Author
+## Autora
 
 **Selene Mailen Bustamante**
