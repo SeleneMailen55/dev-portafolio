@@ -1,12 +1,12 @@
 # Dev Portfolio
 
-Portafolio personal donde muestro mis proyectos, mi formación técnica y mi forma de encarar el desarrollo de software.
+Este es mi portafolio personal, donde muestro los proyectos en los que trabajé, las tecnologías que manejo, y mi forma de resolver problemas como desarrolladora.  
 
-**Sitio en vivo:** 
+**Sitio:** 
 
 ## Sobre este proyecto
 
-Este espacio reúne los proyectos que fui construyendo, y busca reflejar cómo pienso y trabajo a la hora de desarrollar software.
+Este espacio reúne los proyectos, experiencias y prácticas que fui construyendo a lo largo de mi formación, y busca reflejar el trabajo realizado al desarrollar sistemas de software.
 
 ## Tecnologías utilizadas
 
@@ -20,6 +20,7 @@ Este espacio reúne los proyectos que fui construyendo, y busca reflejar cómo p
 
 - Presentación de proyectos destacados con descripción y enlaces en vivo
 - Resumen de habilidades y tecnologías
+- Experiencia 
 - Sección de contacto
 
 ## Cómo ejecutarlo localmente
