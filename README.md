@@ -23,36 +23,6 @@ Este espacio reúne los proyectos, experiencias y prácticas que fui construyend
 - Experiencia 
 - Sección de contacto
 
-## Cómo ejecutarlo localmente
-
-### Requisitos previos
-
-- Tener Node.js y npm instalados
-
-### Instalación
-
-```bash
-# Cloná el repositorio
-git clone https://github.com/SeleneMailen55/dev-portafolio.git
-
-# Entrá a la carpeta del proyecto
-cd dev-portafolio
-
-# Instalá las dependencias
-npm install
-
-# Corré el servidor de desarrollo
-npm run dev
-```
-
-La aplicación va a estar disponible en `http://localhost:5173` (o el puerto que indique la terminal).
-
-### Compilar para producción
-
-```bash
-npm run build
-```
-
 ## Contacto
 
 - Portfolio: 
