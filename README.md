@@ -8,6 +8,8 @@ Este es mi portafolio personal, donde muestro los proyectos en los que trabajé,
 
 Este espacio reúne los proyectos, experiencias y prácticas que fui construyendo a lo largo de mi formación, y busca reflejar el trabajo realizado al desarrollar sistemas de software.
 
+## Vista previa
+
 ## Tecnologías utilizadas
 
 - React
